@@ -1,0 +1,25 @@
+# TEMPORARY, not for main: attaches the Windows 1.1.47+58 installer in
+# upload/ to the v1.1.47 release under a temporary name. The session that
+# made it then swaps it in for the old installer and renames it.
+
+name: Upload Windows installer (once)
+
+on:
+  push:
+    branches: ['claude/windows-installer-upload-*']
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check it is the file that was built
+        run: echo "531d43d3387db09eb2bf6168952f1c893f8b6260a57e6519705205da662658e5  upload/hishab-pro-windows-setup-new.exe" | sha256sum -c -
+      - name: Attach it to v1.1.47
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload v1.1.47 upload/hishab-pro-windows-setup-new.exe -R "${{ github.repository }}"
