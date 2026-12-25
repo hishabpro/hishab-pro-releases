@@ -11,44 +11,93 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/"/>
     <image:image>
+      <image:loc>https://hishab.pro/assets/og-image.jpg</image:loc>
+      <image:title>Hishab PRO (হিসাব প্রো) — Offline Shop POS, Stock &amp; Khata App</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://hishab.pro/assets/till.webp</image:loc>
-      <image:title>Hishab PRO Mobile Sell Screen (হিসাব প্রো বিক্রির পর্দা)</image:title>
+      <image:title>Hishab PRO Mobile Sell &amp; Checkout Screen</image:title>
     </image:image>
     <image:image>
       <image:loc>https://hishab.pro/assets/stock.webp</image:loc>
-      <image:title>Hishab PRO Mobile Stock Screen (হিসাব প্রো স্টক)</image:title>
+      <image:title>Hishab PRO Mobile Stock Control Screen</image:title>
     </image:image>
     <image:image>
       <image:loc>https://hishab.pro/assets/khata.webp</image:loc>
-      <image:title>Hishab PRO Mobile Credit Book Khata (হিসাব প্রো বাকির খাতা)</image:title>
+      <image:title>Hishab PRO Mobile Credit Book (Khata) Screen</image:title>
     </image:image>
     <image:image>
       <image:loc>https://hishab.pro/assets/restaurant.webp</image:loc>
-      <image:title>Hishab PRO Restaurant Tables Screen (রেস্টুরেন্ট টেবিল)</image:title>
+      <image:title>Hishab PRO Mobile Restaurant Tables Screen</image:title>
     </image:image>
     <image:image>
       <image:loc>https://hishab.pro/assets/pharmacy.webp</image:loc>
-      <image:title>Hishab PRO Pharmacy Medicine List (ফার্মেসি ওষুধের তালিকা)</image:title>
+      <image:title>Hishab PRO Mobile Pharmacy Ready Medicine Search Screen</image:title>
     </image:image>
     <image:image>
       <image:loc>https://hishab.pro/assets/more.webp</image:loc>
-      <image:title>Hishab PRO More Menu (আরও মেনু)</image:title>
+      <image:title>Hishab PRO Mobile Reports, Expenses &amp; Settings Menu</image:title>
     </image:image>
     <image:image>
       <image:loc>https://hishab.pro/assets/mac-sell.webp</image:loc>
-      <image:title>Hishab PRO macOS Desktop Sell Counter (কম্পিউটার বিক্রয় কাউন্টার)</image:title>
+      <image:title>Hishab PRO macOS Desktop Sell Counter</image:title>
     </image:image>
     <image:image>
       <image:loc>https://hishab.pro/assets/mac-dash.webp</image:loc>
-      <image:title>Hishab PRO macOS Desktop Dashboard (এক নজরে ড্যাশবোর্ড)</image:title>
+      <image:title>Hishab PRO macOS Desktop Daily Dashboard</image:title>
     </image:image>
     <image:image>
       <image:loc>https://hishab.pro/assets/mac-reports.webp</image:loc>
-      <image:title>Hishab PRO macOS Business Reports (ব্যবসার রিপোর্ট)</image:title>
+      <image:title>Hishab PRO macOS Desktop Business Reports &amp; Profit Chart</image:title>
     </image:image>
     <image:image>
       <image:loc>https://hishab.pro/assets/mac-stock.webp</image:loc>
-      <image:title>Hishab PRO macOS Stock Control (মালপত্র ও স্টক)</image:title>
+      <image:title>Hishab PRO macOS Desktop Stock Control</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://hishab.pro/grocery/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/grocery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/grocery/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/grocery/"/>
+  </url>
+  <url>
+    <loc>https://hishab.pro/pharmacy/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/pharmacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/pharmacy/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/pharmacy/"/>
+  </url>
+  <url>
+    <loc>https://hishab.pro/restaurant/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/restaurant/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/restaurant/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/restaurant/"/>
+  </url>
+  <url>
+    <loc>https://hishab.pro/khata/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/khata/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/khata/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/khata/"/>
+  </url>
+  <url>
+    <loc>https://hishab.pro/desktop/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/desktop/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/desktop/"/>
   </url>
 </urlset>

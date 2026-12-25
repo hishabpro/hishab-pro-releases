@@ -2,11 +2,20 @@
 
 The official public home of **Hishab PRO (হিসাব প্রো)** — offline-first POS, stock, credit book (khata), receipt printing, and daily business reports for shops in Bangladesh on Android, macOS, and Windows.
 
-- **Official Website:** https://hishab.pro/
-- **Download Android App (APK):** https://github.com/hishabpro/hishab-pro-releases/releases/latest/download/hishab-pro.apk
-- **Download Windows Installer:** https://github.com/hishabpro/hishab-pro-releases/releases/latest/download/hishab-pro-windows-setup.exe
-- **Download macOS App (DMG):** https://github.com/hishabpro/hishab-pro-releases/releases/latest/download/hishab-pro-macos.dmg
+## Official Website (`https://hishab.pro/`)
+- **Home:** https://hishab.pro/
+- **Grocery & Retail Shop POS (মুদি দোকান):** https://hishab.pro/grocery/
+- **Pharmacy & Medicine Shop POS (ফার্মেসি):** https://hishab.pro/pharmacy/
+- **Restaurant & Cafe POS (রেস্টুরেন্ট):** https://hishab.pro/restaurant/
+- **Digital Baki Khata (ডিজিটাল বাকির খাতা):** https://hishab.pro/khata/
+- **Desktop POS for macOS & Windows (কম্পিউটার সফটওয়্যার):** https://hishab.pro/desktop/
+- **AI / Structured Brand Summary (`llms.txt`):** https://hishab.pro/llms.txt
 
-This repository holds the official website (`index.html`, `assets/`, `robots.txt`, `sitemap.xml`) and the signed release installers under Releases. There is no source code here.
+## Direct Downloads
+- **Download Android App (APK):** https://github.com/hishabpro/hishab-pro-releases/releases/latest/download/hishab-pro.apk
+- **Download Windows Installer (.exe):** https://github.com/hishabpro/hishab-pro-releases/releases/latest/download/hishab-pro-windows-setup.exe
+- **Download macOS App (.dmg):** https://github.com/hishabpro/hishab-pro-releases/releases/latest/download/hishab-pro-macos.dmg
+
+This repository holds the official website (`index.html`, subpages, `assets/`, `robots.txt`, `sitemap.xml`, `llms.txt`) and the signed release installers under Releases. There is no source code here.
 
 The app checks each update against a published SHA-256 before installing it, and Android refuses any package not signed with the app's own release key.

@@ -1,0 +1,31 @@
+# Hishab PRO (হিসাব প্রো)
+
+> Official website: https://hishab.pro/
+> Offline-first shop POS, inventory, credit book (khata), receipt printing, and daily profit reports app built specifically for shops in Bangladesh. Runs on Android, macOS, and Windows with automatic cloud backup and real-time sync.
+
+## Identity & Quick Facts
+- **Product Name**: Hishab PRO (Bengali: হিসাব প্রো)
+- **Official Domain**: https://hishab.pro/
+- **Platforms**: Android 7.0+ (APK), macOS 13+ (Apple Silicon & Intel DMG), Windows 10/11 64-bit (EXE)
+- **Languages**: Bangla (বাংলা) and English
+- **Architecture**: Offline-first local SQLite database with encrypted cloud backup and multi-device sync
+- **Free Trial**: First 30 days completely free with every feature unlocked
+- **Launch Pricing (BDT)**:
+  - Basic: ৳399/month (no contract, all app features, WhatsApp/SMS receipts)
+  - Pro: ৳599/month (12-month plan, includes free 58mm Bluetooth thermal receipt printer + 2 rolls)
+  - Pro Annual: ৳6,499/year (printer included from day one)
+- **Support Phone / WhatsApp**: +880 1913-451624
+- **Official Releases**: https://github.com/hishabpro/hishab-pro-releases/releases
+
+## Official Pages
+- [Home — Hishab PRO (হিসাব প্রো)](https://hishab.pro/): Overview, Android/macOS/Windows downloads, pricing, and FAQ.
+- [Grocery & General Store POS (মুদি দোকানের হিসাব)](https://hishab.pro/grocery/): Barcode & quick-search till, weight/pack units, wholesale pricing, stock alerts, and khata.
+- [Pharmacy & Medicine Shop POS (ফার্মেসি সফটওয়্যার)](https://hishab.pro/pharmacy/): 24,000+ ready Bangladesh medicine catalog, strip/tablet/box sales, expiry tracking, and prescription photos.
+- [Restaurant & Cafe POS (রেস্টুরেন্ট ম্যানেজমেন্ট)](https://hishab.pro/restaurant/): Table management, kitchen tickets (KOT), parcel orders, waiter ordering, and split payments.
+- [Digital Baki Khata (ডিজিটাল বাকির খাতা)](https://hishab.pro/khata/): Customer and supplier credit ledgers, due dates, cash/bKash/Nagad payments, and WhatsApp/SMS reminders.
+- [Desktop POS for macOS & Windows (কম্পিউটার সফটওয়্যার)](https://hishab.pro/desktop/): Counter billing with keyboard shortcuts, USB/network/Bluetooth receipt printers, barcode scanners, and live sync with Android.
+
+## Direct Official Downloads (Latest Release)
+- Android APK: https://github.com/hishabpro/hishab-pro-releases/releases/latest/download/hishab-pro.apk
+- Windows Installer (.exe): https://github.com/hishabpro/hishab-pro-releases/releases/latest/download/hishab-pro-windows-setup.exe
+- macOS Disk Image (.dmg): https://github.com/hishabpro/hishab-pro-releases/releases/latest/download/hishab-pro-macos.dmg

@@ -208,9 +208,17 @@
 
   /* ---- top bar ---- */
   .top { background: var(--green); color: var(--cream); }
-  .top .wrap { display: flex; align-items: center; gap: 12px; padding-top: 14px; padding-bottom: 14px; }
+  .top .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; padding-top: 14px; padding-bottom: 14px; }
   .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; text-decoration: none; margin-right: auto; }
   .brand img { width: 36px; height: 36px; border-radius: 10px; }
+  .topnav { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 15px; font-weight: 600; }
+  .topnav a { text-decoration: none; opacity: .88; padding: 4px 2px; }
+  .topnav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+  .more-link { display: inline-block; margin-top: 8px; font-size: 14.5px; font-weight: 700; color: var(--green-soft); text-decoration: none; }
+  .more-link:hover { text-decoration: underline; }
+  .foot-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+  .foot-links a { text-decoration: none; font-weight: 600; }
+  .foot-links a:hover { text-decoration: underline; color: var(--green-deep); }
   .lang { display: flex; background: rgba(251,245,230,.14); border-radius: 999px; padding: 3px; }
   .lang button {
     font: inherit; font-size: 14px; font-weight: 700; color: var(--cream);
@@ -443,6 +451,13 @@
       <img src="assets/icon.png" alt="" width="36" height="36">
       <span data-l="bn">হিসাব প্রো</span><span data-l="en">Hishab PRO</span>
     </a>
+    <nav class="topnav" aria-label="Shop solutions">
+      <a href="/grocery/"><span data-l="bn">মুদি দোকান</span><span data-l="en">Grocery</span></a>
+      <a href="/pharmacy/"><span data-l="bn">ফার্মেসি</span><span data-l="en">Pharmacy</span></a>
+      <a href="/restaurant/"><span data-l="bn">রেস্টুরেন্ট</span><span data-l="en">Restaurant</span></a>
+      <a href="/khata/"><span data-l="bn">বাকির খাতা</span><span data-l="en">Khata</span></a>
+      <a href="/desktop/"><span data-l="bn">কম্পিউটার</span><span data-l="en">Desktop</span></a>
+    </nav>
     <div class="lang" role="group" aria-label="Language">
       <button type="button" data-set="bn" aria-pressed="true">বাংলা</button>
       <button type="button" data-set="en" aria-pressed="false">English</button>
@@ -504,6 +519,7 @@
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M9 9h6M9 13h6"/></svg></div>
           <h3><span data-l="bn">বাকির খাতা</span><span data-l="en">Credit book (khata)</span></h3>
           <p><span data-l="bn">কাস্টমার ও সাপ্লায়ারের পাওনা-দেনা, তারিখসহ। বাকি আদায়ের জন্য মনে করিয়ে দেওয়ার মেসেজ।</span><span data-l="en">Who owes you and whom you owe, with due dates. Send reminders to collect.</span></p>
+          <a class="more-link" href="/khata/"><span data-l="bn">বাকির খাতা সম্পর্কে জানুন →</span><span data-l="en">Explore Digital Khata →</span></a>
         </div>
         <div class="card">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg></div>
@@ -550,11 +566,11 @@
       <p class="sub"><span data-l="bn">শুরুতে দোকানের ধরন বেছে নিন। যে সুবিধা আপনার দরকার নেই, সেটা পর্দায় আসবেই না।</span><span data-l="en">Pick your shop type when you start. Features you do not need never appear on screen.</span></p>
       <div class="types">
         <div class="card type"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h14l-1.200 10H6.200z"/><path d="M9 9a3 3 0 0 1 6 0"/></svg></div>
-          <div><h3><span data-l="bn">মুদি দোকান</span><span data-l="en">Grocery</span></h3><p><span data-l="bn">কেজি-লিটারে বিক্রি, পাইকারি দাম, মেয়াদের তারিখ।</span><span data-l="en">Sell by weight or volume, wholesale prices, expiry dates.</span></p></div></div>
+          <div><h3><span data-l="bn">মুদি দোকান</span><span data-l="en">Grocery</span></h3><p><span data-l="bn">কেজি-লিটারে বিক্রি, পাইকারি দাম, মেয়াদের তারিখ।</span><span data-l="en">Sell by weight or volume, wholesale prices, expiry dates.</span></p><a class="more-link" href="/grocery/"><span data-l="bn">বিস্তারিত দেখুন →</span><span data-l="en">Grocery POS details →</span></a></div></div>
         <div class="card type"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="9" width="16" height="6" rx="3" transform="rotate(-45 12 12)"/><path d="m9.900 9.900 4.200 4.200"/></svg></div>
-          <div><h3><span data-l="bn">ফার্মেসি</span><span data-l="en">Pharmacy</span></h3><p><span data-l="bn">২৪,০০০+ ওষুধের তৈরি তালিকা, পাতা ও ট্যাবলেটে বিক্রি, প্রেসক্রিপশনের ছবি।</span><span data-l="en">A ready list of 24,000+ medicines, sell by strip or tablet, prescription photos.</span></p></div></div>
+          <div><h3><span data-l="bn">ফার্মেসি</span><span data-l="en">Pharmacy</span></h3><p><span data-l="bn">২৪,০০০+ ওষুধের তৈরি তালিকা, পাতা ও ট্যাবলেটে বিক্রি, প্রেসক্রিপশনের ছবি।</span><span data-l="en">A ready list of 24,000+ medicines, sell by strip or tablet, prescription photos.</span></p><a class="more-link" href="/pharmacy/"><span data-l="bn">বিস্তারিত দেখুন →</span><span data-l="en">Pharmacy POS details →</span></a></div></div>
         <div class="card type"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 2 2v8M5 3v5m4-5v5M17 3c-2 1.500-3 4-3 7h3zm0 0v18"/></svg></div>
-          <div><h3><span data-l="bn">রেস্টুরেন্ট ও খাবারের দোকান</span><span data-l="en">Restaurant and food shop</span></h3><p><span data-l="bn">টেবিল, রান্নাঘরের টিকিট, পার্সেল, ওয়েটারের ফোন থেকে অর্ডার।</span><span data-l="en">Tables, kitchen tickets, parcels, and orders from a waiter's phone.</span></p></div></div>
+          <div><h3><span data-l="bn">রেস্টুরেন্ট ও খাবারের দোকান</span><span data-l="en">Restaurant and food shop</span></h3><p><span data-l="bn">টেবিল, রান্নাঘরের টিকিট, পার্সেল, ওয়েটারের ফোন থেকে অর্ডার।</span><span data-l="en">Tables, kitchen tickets, parcels, and orders from a waiter's phone.</span></p><a class="more-link" href="/restaurant/"><span data-l="bn">বিস্তারিত দেখুন →</span><span data-l="en">Restaurant POS details →</span></a></div></div>
         <div class="card type"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.200"/><path d="M11 17.500h2"/></svg></div>
           <div><h3><span data-l="bn">ইলেকট্রনিক্স ও মোবাইল</span><span data-l="en">Electronics and mobile</span></h3><p><span data-l="bn">সিরিয়াল ও আইএমইআই নম্বর, ওয়ারেন্টি, কিস্তিতে বিক্রি।</span><span data-l="en">Serial and IMEI numbers, warranty, sales on instalments (kisti).</span></p></div></div>
         <div class="card type"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 4 7l2 3 2-1v11h8V9l2 1 2-3-4-3a4 4 0 0 1-8 0z"/></svg></div>
@@ -655,7 +671,7 @@
           </p>
         </div>
         <ol class="steps">
-          <li><div><b><span data-l="bn">ডাউনলোড করুন</span><span data-l="en">Download</span></b><span class="t"><span data-l="bn">উপরের বোতামে চাপ দিন। ফাইলটি প্রায় ১০৫ এমবি, তাই ওয়াই-ফাই হলে ভালো।</span><span data-l="en">Tap the button. The file is about 105 MB, so Wi-Fi is best.</span></span></div></li>
+          <li><div><b><span data-l="bn">ডাউনলোড করুন</span><span data-l="en">Download</span></b><span class="t"><span data-l="bn">উপরের বোতামে চাপ দিন। ফাইলটি প্রায় ১০২ এমবি, তাই ওয়াই-ফাই হলে ভালো।</span><span data-l="en">Tap the button. The file is about 102 MB, so Wi-Fi is best.</span></span></div></li>
           <li><div><b><span data-l="bn">ফাইলটি খুলুন</span><span data-l="en">Open the file</span></b><span class="t"><span data-l="bn">ডাউনলোড শেষ হলে নোটিফিকেশন থেকে বা Downloads ফোল্ডার থেকে hishab-pro.apk খুলুন।</span><span data-l="en">When it finishes, open hishab-pro.apk from the notification or your Downloads folder.</span></span></div></li>
           <li><div><b><span data-l="bn">অনুমতি দিন</span><span data-l="en">Allow the install</span></b><span class="t"><span data-l="bn">ফোন জিজ্ঞেস করলে Settings-এ গিয়ে "Allow from this source" চালু করুন, তারপর ফিরে এসে Install চাপুন।</span><span data-l="en">If your phone asks, go to Settings, turn on "Allow from this source", come back and tap Install.</span></span></div></li>
           <li><div><b><span data-l="bn">অ্যাপ খুলে লগইন করুন</span><span data-l="en">Open and sign in</span></b><span class="t"><span data-l="bn">গুগল অ্যাকাউন্ট বা মোবাইল নম্বর দিয়ে লগইন করে দোকানের ধরন বেছে নিন।</span><span data-l="en">Sign in with your Google account or mobile number, then pick your shop type.</span></span></div></li>
@@ -665,7 +681,7 @@
       <div class="facts">
         <div class="fact"><small><span data-l="bn">সর্বশেষ সংস্করণ</span><span data-l="en">Latest version</span></small><b class="v-num">—</b></div>
         <div class="fact"><small><span data-l="bn">প্রকাশের তারিখ</span><span data-l="en">Released</span></small><b class="v-date">—</b></div>
-        <div class="fact"><small><span data-l="bn">ফাইলের আকার</span><span data-l="en">Download size</span></small><b class="v-mb">≈ 105 MB</b></div>
+        <div class="fact"><small><span data-l="bn">ফাইলের আকার</span><span data-l="en">Download size</span></small><b class="v-mb">≈ 102 MB</b></div>
         <div class="fact"><small><span data-l="bn">যে ফোনে চলবে</span><span data-l="en">Works on</span></small><b><span data-l="bn">Android ৭.০ বা নতুন</span><span data-l="en">Android 7.0 or newer</span></b></div>
       </div>
     </div>
@@ -808,8 +824,15 @@
 
 <footer>
   <div class="wrap">
-    <span><span data-l="bn">হিসাব প্রো — বাংলাদেশের দোকানের জন্য তৈরি।</span><span data-l="en">Hishab PRO — made for shops in Bangladesh.</span></span>
-    <a href="https://github.com/hishabpro/hishab-pro-releases/releases"><span data-l="bn">সব সংস্করণ</span><span data-l="en">All versions</span></a>
+    <span><span data-l="bn">হিসাব প্রো (Hishab PRO) — বাংলাদেশের দোকানের জন্য তৈরি।</span><span data-l="en">Hishab PRO — made for shops in Bangladesh.</span></span>
+    <div class="foot-links">
+      <a href="/grocery/"><span data-l="bn">মুদি দোকান</span><span data-l="en">Grocery</span></a>
+      <a href="/pharmacy/"><span data-l="bn">ফার্মেসি</span><span data-l="en">Pharmacy</span></a>
+      <a href="/restaurant/"><span data-l="bn">রেস্টুরেন্ট</span><span data-l="en">Restaurant</span></a>
+      <a href="/khata/"><span data-l="bn">বাকির খাতা</span><span data-l="en">Khata</span></a>
+      <a href="/desktop/"><span data-l="bn">কম্পিউটার</span><span data-l="en">Desktop</span></a>
+      <a href="https://github.com/hishabpro/hishab-pro-releases/releases"><span data-l="bn">সব সংস্করণ</span><span data-l="en">All versions</span></a>
+    </div>
   </div>
 </footer>
 
