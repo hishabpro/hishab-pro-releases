@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://hishab.pro/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/"/>
+    <image:image>
+      <image:loc>https://hishab.pro/assets/till.webp</image:loc>
+      <image:title>Hishab PRO Mobile Sell Screen (হিসাব প্রো বিক্রির পর্দা)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hishab.pro/assets/stock.webp</image:loc>
+      <image:title>Hishab PRO Mobile Stock Screen (হিসাব প্রো স্টক)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hishab.pro/assets/khata.webp</image:loc>
+      <image:title>Hishab PRO Mobile Credit Book Khata (হিসাব প্রো বাকির খাতা)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hishab.pro/assets/restaurant.webp</image:loc>
+      <image:title>Hishab PRO Restaurant Tables Screen (রেস্টুরেন্ট টেবিল)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hishab.pro/assets/pharmacy.webp</image:loc>
+      <image:title>Hishab PRO Pharmacy Medicine List (ফার্মেসি ওষুধের তালিকা)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hishab.pro/assets/more.webp</image:loc>
+      <image:title>Hishab PRO More Menu (আরও মেনু)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hishab.pro/assets/mac-sell.webp</image:loc>
+      <image:title>Hishab PRO macOS Desktop Sell Counter (কম্পিউটার বিক্রয় কাউন্টার)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hishab.pro/assets/mac-dash.webp</image:loc>
+      <image:title>Hishab PRO macOS Desktop Dashboard (এক নজরে ড্যাশবোর্ড)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hishab.pro/assets/mac-reports.webp</image:loc>
+      <image:title>Hishab PRO macOS Business Reports (ব্যবসার রিপোর্ট)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hishab.pro/assets/mac-stock.webp</image:loc>
+      <image:title>Hishab PRO macOS Stock Control (মালপত্র ও স্টক)</image:title>
+    </image:image>
+  </url>
+</urlset>

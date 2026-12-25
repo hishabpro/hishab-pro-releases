@@ -1,0 +1,16 @@
+{
+  "name": "Hishab PRO — হিসাব প্রো",
+  "short_name": "Hishab PRO",
+  "description": "Offline-first POS, stock, credit book (khata), and business reports app for shops in Bangladesh on Android, macOS, and Windows.",
+  "start_url": "https://hishab.pro/",
+  "display": "browser",
+  "background_color": "#F6F8FB",
+  "theme_color": "#0E5A44",
+  "icons": [
+    {
+      "src": "assets/icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
