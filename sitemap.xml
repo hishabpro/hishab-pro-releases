@@ -4,11 +4,11 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://hishab.pro/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/"/>
     <image:image>
       <image:loc>https://hishab.pro/assets/og-image.jpg</image:loc>
@@ -56,48 +56,102 @@
     </image:image>
   </url>
   <url>
+    <loc>https://hishab.pro/en/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/"/>
+  </url>
+  <url>
     <loc>https://hishab.pro/grocery/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/grocery/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/grocery/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/en/grocery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/grocery/"/>
+  </url>
+  <url>
+    <loc>https://hishab.pro/en/grocery/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/grocery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/en/grocery/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/grocery/"/>
   </url>
   <url>
     <loc>https://hishab.pro/pharmacy/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/pharmacy/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/pharmacy/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/en/pharmacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/pharmacy/"/>
+  </url>
+  <url>
+    <loc>https://hishab.pro/en/pharmacy/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/pharmacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/en/pharmacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/pharmacy/"/>
   </url>
   <url>
     <loc>https://hishab.pro/restaurant/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/restaurant/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/restaurant/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/en/restaurant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/restaurant/"/>
+  </url>
+  <url>
+    <loc>https://hishab.pro/en/restaurant/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/restaurant/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/en/restaurant/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/restaurant/"/>
   </url>
   <url>
     <loc>https://hishab.pro/khata/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/khata/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/khata/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/en/khata/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/khata/"/>
+  </url>
+  <url>
+    <loc>https://hishab.pro/en/khata/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/khata/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/en/khata/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/khata/"/>
   </url>
   <url>
     <loc>https://hishab.pro/desktop/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/desktop/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/desktop/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/en/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/desktop/"/>
+  </url>
+  <url>
+    <loc>https://hishab.pro/en/desktop/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hishab.pro/en/desktop/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hishab.pro/desktop/"/>
   </url>
 </urlset>

@@ -26,7 +26,7 @@
 <meta name="theme-color" content="#0E5A44">
 <link rel="canonical" href="https://hishab.pro/">
 <link rel="alternate" hreflang="bn-BD" href="https://hishab.pro/">
-<link rel="alternate" hreflang="en" href="https://hishab.pro/?lang=en">
+<link rel="alternate" hreflang="en" href="https://hishab.pro/en/">
 <link rel="alternate" hreflang="x-default" href="https://hishab.pro/">
 <link rel="manifest" href="site.webmanifest">
 <link rel="icon" href="assets/favicon.png">
@@ -39,7 +39,7 @@
       "@type": "WebSite",
       "@id": "https://hishab.pro/#website",
       "name": "Hishab PRO",
-      "alternateName": ["হিসাব প্রো", "HishabPRO", "hishab.pro"],
+      "alternateName": ["হিসাব প্রো", "Hishab Pro", "HishabPRO", "Hisab Pro", "hishab.pro"],
       "url": "https://hishab.pro/",
       "inLanguage": ["bn-BD", "en"]
     },
@@ -47,13 +47,14 @@
       "@type": "Organization",
       "@id": "https://hishab.pro/#organization",
       "name": "Hishab PRO",
-      "alternateName": "হিসাব প্রো",
+      "alternateName": ["হিসাব প্রো", "Hishab Pro", "HishabPRO", "Hisab Pro"],
       "url": "https://hishab.pro/",
       "logo": {
         "@type": "ImageObject",
         "url": "https://hishab.pro/assets/icon.png"
       },
       "sameAs": [
+        "https://github.com/hishabpro",
         "https://github.com/hishabpro/hishab-pro-releases"
       ],
       "contactPoint": {
@@ -882,17 +883,21 @@
     var els = document.querySelectorAll(sel);
     for (var i = 0; i < els.length; i++) els[i].textContent = text;
   }
+  var isEnPath = /^\/en(\/|$)/.test(location.pathname);
   function setLang(lang) {
-    root.setAttribute('data-lang', lang);
     try { localStorage.setItem('lang', lang); } catch (e) {}
+    if (lang === 'en' && !isEnPath) { location.href = '/en/' + location.hash; return; }
+    if (lang === 'bn' && isEnPath) { location.href = '/' + location.hash; return; }
+    root.setAttribute('data-lang', lang);
     paint();
   }
 
-  var want = null;
-  var m = /[?&]lang=(bn|en)\b/.exec(location.search);
-  if (m) want = m[1];
-  if (!want) { try { want = localStorage.getItem('lang'); } catch (e) {} }
-  if (want === 'en' || want === 'bn') root.setAttribute('data-lang', want);
+  if (isEnPath) {
+    root.setAttribute('data-lang', 'en');
+  } else {
+    var m = /[?&]lang=(bn|en)\b/.exec(location.search);
+    if (m && m[1] === 'en') root.setAttribute('data-lang', 'en');
+  }
 
   var buttons = document.querySelectorAll('.lang button');
   for (var i = 0; i < buttons.length; i++) {

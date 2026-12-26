@@ -18,12 +18,12 @@
 - **Official Releases**: https://github.com/hishabpro/hishab-pro-releases/releases
 
 ## Official Pages
-- [Home — Hishab PRO (হিসাব প্রো)](https://hishab.pro/): Overview, Android/macOS/Windows downloads, pricing, and FAQ.
-- [Grocery & General Store POS (মুদি দোকানের হিসাব)](https://hishab.pro/grocery/): Barcode & quick-search till, weight/pack units, wholesale pricing, stock alerts, and khata.
-- [Pharmacy & Medicine Shop POS (ফার্মেসি সফটওয়্যার)](https://hishab.pro/pharmacy/): 24,000+ ready Bangladesh medicine catalog, strip/tablet/box sales, expiry tracking, and prescription photos.
-- [Restaurant & Cafe POS (রেস্টুরেন্ট ম্যানেজমেন্ট)](https://hishab.pro/restaurant/): Table management, kitchen tickets (KOT), parcel orders, waiter ordering, and split payments.
-- [Digital Baki Khata (ডিজিটাল বাকির খাতা)](https://hishab.pro/khata/): Customer and supplier credit ledgers, due dates, cash/bKash/Nagad payments, and WhatsApp/SMS reminders.
-- [Desktop POS for macOS & Windows (কম্পিউটার সফটওয়্যার)](https://hishab.pro/desktop/): Counter billing with keyboard shortcuts, USB/network/Bluetooth receipt printers, barcode scanners, and live sync with Android.
+- [Home — Hishab PRO (হিসাব প্রো)](https://hishab.pro/) ([English](https://hishab.pro/en/)): Overview, Android/macOS/Windows downloads, pricing, and FAQ.
+- [Grocery & General Store POS (মুদি দোকানের হিসাব)](https://hishab.pro/grocery/) ([English](https://hishab.pro/en/grocery/)): Barcode & quick-search till, weight/pack units, wholesale pricing, stock alerts, and khata.
+- [Pharmacy & Medicine Shop POS (ফার্মেসি সফটওয়্যার)](https://hishab.pro/pharmacy/) ([English](https://hishab.pro/en/pharmacy/)): 24,000+ ready Bangladesh medicine catalog, strip/tablet/box sales, expiry tracking, and prescription photos.
+- [Restaurant & Cafe POS (রেস্টুরেন্ট ম্যানেজমেন্ট)](https://hishab.pro/restaurant/) ([English](https://hishab.pro/en/restaurant/)): Table management, kitchen tickets (KOT), parcel orders, waiter ordering, and split payments.
+- [Digital Baki Khata (ডিজিটাল বাকির খাতা)](https://hishab.pro/khata/) ([English](https://hishab.pro/en/khata/)): Customer and supplier credit ledgers, due dates, cash/bKash/Nagad payments, and WhatsApp/SMS reminders.
+- [Desktop POS for macOS & Windows (কম্পিউটার সফটওয়্যার)](https://hishab.pro/desktop/) ([English](https://hishab.pro/en/desktop/)): Counter billing with keyboard shortcuts, USB/network/Bluetooth receipt printers, barcode scanners, and live sync with Android.
 
 ## Direct Official Downloads (Latest Release)
 - Android APK: https://github.com/hishabpro/hishab-pro-releases/releases/latest/download/hishab-pro.apk
