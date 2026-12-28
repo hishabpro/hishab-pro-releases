@@ -666,6 +666,10 @@
               <span data-l="bn">APK ডাউনলোড করুন</span><span data-l="en">Download the APK</span>
             </a>
           </div>
+          <p class="note" id="dl-plain">
+            <span data-l="bn">গুগল যদি ইনস্টল আটকে দেয়, <a href="https://github.com/hishabpro/hishab-pro-releases/releases/latest/download/hishab-pro-without-alerts.apk">এই APK-টি নিন</a>। সব একই, শুধু বিকাশ, নগদ ও রকেটে টাকা আসার খবর পড়ার সুবিধাটি নেই।</span>
+            <span data-l="en">If Google blocks the install, <a href="https://github.com/hishabpro/hishab-pro-releases/releases/latest/download/hishab-pro-without-alerts.apk">use this APK</a>. It is the same app, without the part that reads bKash, Nagad and Rocket payment alerts.</span>
+          </p>
           <p class="note">
             <span data-l="bn">একবার ইনস্টল করলে নতুন সংস্করণ অ্যাপের ভেতর থেকেই পাওয়া যায় — আবার এখানে আসতে হবে না।</span>
             <span data-l="en">After the first install, new versions arrive inside the app. You will not need to come back here.</span>
@@ -925,6 +929,8 @@
       offIfMissing('dl-windows', desktop.win);
       offIfMissing('dl-mac', desktop.mac);
       paint();
+      // Only while the release has one: see tool/release.js in the app's repository.
+      document.getElementById('dl-plain').hidden = !files['hishab-pro-without-alerts.apk'];
       if (!asset) return;
       release = {
         version: j.tag_name.replace(/^v/, ''),
