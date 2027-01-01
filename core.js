@@ -43,20 +43,19 @@ function num(el,text){
     if(/\d/.test(ch)&&c.firstElementChild)c.firstElementChild.style.transform=`translateY(${-10*ch}%)`;else if(!/\d/.test(ch))c.textContent=ch});
 }
 
-/* language: navigate cleanly between Bangla and /en/ twins; 404 switches in place */
+/* language: plain links between a page and its twin (they keep your place); only the 404 page switches in place */
 const jobs=[],onLang=f=>jobs.push(f);
 function speak(l,first){
-  if(!first&&root.dataset.twin&&l!==root.lang){
-    try{localStorage.setItem('hp-lang',l)}catch{}
-    location.href=root.dataset.twin+location.hash;
-    return;
-  }
   root.lang=l;const t=root.dataset[l==='bn'?'titleBn':'titleEn'];if(t)document.title=t;
   $$('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
   if(!first)try{localStorage.setItem('hp-lang',l)}catch{}
   jobs.forEach(f=>f());
 }
 $$('.lang button').forEach(b=>b.addEventListener('click',()=>speak(b.dataset.set)));
+$$('.lang a').forEach(a=>a.addEventListener('click',e=>{
+  if(a.dataset.set===root.lang)return e.preventDefault();
+  try{localStorage.setItem('hp-lang',a.dataset.set)}catch{}
+  a.hash=location.hash}));
 
 /* header: turns solid after a little scrolling; on phones it steps aside while reading down and returns on the way up */
 const top=$('.top'),sheet=$('#sheet'),burger=$('.burger');let was=scrollY,turn=scrollY;

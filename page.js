@@ -63,6 +63,55 @@ if($('#lines')){
   am.addEventListener('click',e=>{const b=e.target.closest('button');if(b){const s=+b.dataset.s;if(!s){due=first;log=[]}else{due-=s;log.push([s,way])}draw(true);am.querySelector('button:not([disabled])').focus({preventScroll:true})}});
   onLang(draw)}
 
+/* shared by the calculators: a slider that fills as it moves */
+const fillRange=r=>r.style.setProperty('--f',(r.value-r.min)/(r.max-r.min)*100+'%');
+const chips=(box,list,on,say)=>{box.innerHTML=list.map(v=>`<button type="button" data-v="${v}" aria-pressed="${v===on}">${say(v)}</button>`).join('')};
+const pickChip=(box,f)=>box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;f(+b.dataset.v);box.querySelector(`[data-v="${b.dataset.v}"]`).focus({preventScroll:true})});
+
+/* electronics: a price split into equal kistis */
+if($('#kist')){
+  const price=$('#kp'),down=$('#kd'),box=$('#km');let months=6;
+  const M=[['জানু','Jan'],['ফেব্রু','Feb'],['মার্চ','Mar'],['এপ্রিল','Apr'],['মে','May'],['জুন','Jun'],['জুলাই','Jul'],['আগস্ট','Aug'],['সেপ্টে','Sep'],['অক্টো','Oct'],['নভে','Nov'],['ডিসে','Dec']];
+  const draw=()=>{const p=+price.value,d=Math.round(p*down.value/100/100)*100,left=p-d,each=Math.ceil(left/months/10)*10,now=new Date();
+    $('#kpo').textContent=dig(cash(p));$('#kdo').textContent=dig(cash(d));[price,down].forEach(fillRange);
+    price.setAttribute('aria-valuetext',dig(cash(p)));down.setAttribute('aria-valuetext',dig(cash(d)));
+    chips(box,[3,4,6,9,12],months,v=>dig(v)+(bn()?' মাস':' months'));
+    $('#kn').textContent=bn()?dig(months)+' কিস্তি':months+' kistis';
+    const rows=[];let rest=left;
+    for(let i=1;i<=months;i++){const a=i<months?Math.min(each,rest):rest,m=new Date(now.getFullYear(),now.getMonth()+i,5);rest-=a;
+      if(i<4||i===months)rows.push(`<p>${bn()?`${dig(i)} নম্বর, ৫ ${M[m.getMonth()][0]}`:`No. ${i}, 5 ${M[m.getMonth()][1]}`}<b>${dig(cash(a))}</b></p>`);else if(i===4)rows.push('<p class="dots" aria-hidden="true">···</p>')}
+    $('#krows').innerHTML=`<p>${two('আজ নগদ','Paid today')}<b>${dig(cash(d))}</b></p>`+rows.join('');num($('#ksum'),cash(left))};
+  [price,down].forEach(r=>r.addEventListener('input',draw));pickChip(box,v=>{months=v;draw()});onLang(draw)}
+
+/* clothing: one shirt, every size and colour */
+if($('#sg')){
+  const sizes=['S','M','L','XL'],cols=[['সাদা','White','#fff'],['নীল','Blue','#2F5D9B'],['মেরুন','Maroon','#7C2431']],full=()=>[[3,5,4,1],[2,6,3,2],[1,4,2,0]],box=$('#sg');let n=full(),sold=0;
+  box.innerHTML='<span></span>'+sizes.map(s=>`<span>${s}</span>`).join('')+cols.map((c,i)=>`<span class="l" style="--c:${c[2]}">${two(c[0],c[1])}</span>`+sizes.map((s,j)=>`<button type="button" data-i="${i}" data-j="${j}"></button>`).join('')).join('');
+  const draw=()=>{let out=0;[...box.querySelectorAll('button')].forEach(b=>{const i=+b.dataset.i,j=+b.dataset.j,q=n[i][j];if(!q)out++;b.textContent=q?dig(q):two('শেষ','Out');b.classList.toggle('z',!q);b.disabled=!q;b.setAttribute('aria-label',two(`${cols[i][0]}, ${sizes[j]}: ${dig(q)}টি আছে, একটি বেচুন`,`${cols[i][1]}, ${sizes[j]}: ${q} left, sell one`))});
+    $('#gleft').textContent=bn()?`${dig(out)}টি শেষ`:`${out} sold out`;$('#gleft').className=out?'r':'';num($('#gsum'),cash(sold*850))};
+  box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;n[b.dataset.i][b.dataset.j]--;sold++;pop(b,[{transform:'scale(.88)'},{transform:'none'}],380);draw()});
+  $('#gre').addEventListener('click',()=>{n=full();sold=0;draw()});onLang(draw)}
+
+/* hardware: a truck of sand, measured */
+if($('#lorry')){
+  const r=['tl','tw','th','tr'].map(i=>$('#'+i));
+  const draw=()=>{const [l,w,h,rate]=r.map(x=>+x.value),cft=l*w*h;r.forEach(fillRange);
+    const ft=v=>dig(v)+(bn()?' ফুট':' ft');['tlo','two','tho'].forEach((id,i)=>{$('#'+id).textContent=ft(r[i].value);r[i].setAttribute('aria-valuetext',ft(r[i].value))});$('#tro').textContent=dig(cash(rate));r[3].setAttribute('aria-valuetext',dig(cash(rate)));
+    $('#tdim').textContent=dig(`${l} × ${w} × ${h}`);$('#tcft').textContent=dig(Math.round(cft*10)/10)+(bn()?' সিএফটি':' cft');num($('#tcost'),cash(Math.round(cft*rate)));
+    const len=80+(l-6)/14*116,top=100-h/6*74,x=216-len;
+    $('#bed').style.transform=`translateX(${x-20}px) scaleX(${len/196})`;$('#bed').style.transformOrigin='20px 0';
+    $('#heap').setAttribute('d',`M${x+5} 102L${x+12} ${top+14}Q${x+len/2} ${top-12} ${x+len-12} ${top+14}L${x+len-5} 102z`);$('#grain').setAttribute('d',`M${x+22} ${top+22}H${x+len-20}M${x+17} ${Math.min(96,top+36)}H${x+len-16}`)};
+  r.forEach(x=>x.addEventListener('input',draw));onLang(draw)}
+
+/* online shop: what comes back, and what is left */
+if($('#boxes')){
+  const r=$('#pn'),box=$('#boxes');let back=20,fee=110;
+  const draw=()=>{const n=+r.value,bad=Math.round(n*back/100),ok=n-bad;fillRange(r);$('#pno').textContent=dig(n)+(bn()?'টি':'');
+    chips($('#pr'),[5,10,20,30],back,v=>dig(v)+'%');chips($('#pc'),[60,110,130],fee,v=>dig(cash(v)));
+    box.innerHTML=Array.from({length:n},(_,i)=>`<i${i>=ok?' class="b"':''}></i>`).join('');
+    $('#pback').textContent=bn()?`${dig(bad)}টি ফেরত`:`${bad} returned`;$('#pd').textContent=dig(ok)+(bn()?'টি':'');$('#pcod').textContent=dig(cash(ok*1200));$('#ploss').textContent='− '+dig(cash(bad*fee));num($('#pnet'),cash(ok*1200-bad*fee))};
+  r.addEventListener('input',draw);pickChip($('#pr'),v=>{back=v;draw()});pickChip($('#pc'),v=>{fee=v;draw()});onLang(draw)}
+
 if($('#view'))HP.desk();
 HP.start();
 }
