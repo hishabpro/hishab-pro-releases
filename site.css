@@ -1,4 +1,8 @@
 /* Hishab PRO website concept. Brand: green 04553F, cream FDF8EE, red dot E8422F. */
+/* Fonts: Figtree and Noto Sans Bengali, SIL Open Font License 1.1, trimmed by website-build/fonts.py. */
+@font-face{font-family:Figtree;font-weight:500 700;font-display:swap;src:url(assets/fonts/figtree.woff2) format("woff2")}
+@font-face{font-family:"Noto Sans Bengali";font-weight:400 700;font-display:swap;src:url(assets/fonts/noto-bengali.woff2) format("woff2");unicode-range:U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
+@font-face{font-family:"Noto Mini";font-weight:400 700;font-display:swap;src:url(assets/fonts/noto-mini.woff2) format("woff2");unicode-range:U+0982,U+09AC,U+09B2,U+09BE,U+09F3}
 :root{
   --green:#04553F;--green-2:#0E6A50;--green-deep:#033A2C;--night:#06251D;
   --cream:#FDF8EE;--cream-2:#F6EEDB;--mint:#CEE3DE;--red:#E8422F;
@@ -7,14 +11,16 @@
   --settle:cubic-bezier(.22,1,.36,1);
   --out:cubic-bezier(.05,.7,.1,1);--glide:cubic-bezier(.3,.05,.1,1);
   --b:700;--m:600;--s:500;
+  --font:Figtree,"Noto Sans Bengali",system-ui,sans-serif;
 }
+html[lang=en]{--font:Figtree,"Noto Mini","Noto Sans Bengali",system-ui,sans-serif}
 @supports(animation-timing-function:linear(0,1)){:root{
   --spring:linear(0,.09,.295,.535,.756,.929,1.045,1.107,1.126,1.117,1.092,1.062,1.033,1.011,.996,.987,.984,.985,.988,.992,.995,.998,1,1.002,1);
   --settle:linear(0,.053,.173,.321,.47,.605,.719,.81,.88,.931,.967,.99,1.004,1.012,1.015,1.015,1.012,1.007,1.004,1.002,1);
 }}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--floor);color:var(--ink);color-scheme:light;font:17px/1.65 Figtree,"Noto Sans Bengali",system-ui,sans-serif;font-synthesis:none;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0;background:var(--floor);color:var(--ink);color-scheme:light;font:17px/1.65 var(--font);font-synthesis:none;-webkit-font-smoothing:antialiased;overflow-x:clip}
 html[lang=bn] span[lang=en],html[lang=en] span[lang=bn]{display:none!important}
 h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}ul,ol{list-style:none}
 h1,h2{font-weight:var(--b);line-height:1.22;text-wrap:balance}
@@ -24,7 +30,7 @@ html[lang=en] :is(h1,h2){line-height:1.08;letter-spacing:-.026em;font-weight:700
 html[lang=en] :is(h3,.brand,.memo p:last-of-type,.plan .p,.call b){letter-spacing:-.018em}
 html[lang=en] .hero h1{font-size:clamp(38px,4.5vw,64px);line-height:1.06;letter-spacing:-.03em}
 html[lang=en] .lede{letter-spacing:-.004em}
-.dash,.screen,.slip,.app{font-family:Figtree,"Noto Sans Bengali",system-ui,sans-serif}
+.dash,.screen,.slip,.app{font-family:var(--font)}
 .tk{font-style:normal;font-weight:500;font-size:.84em;margin-right:-.03em}
 h3{font-size:21px;line-height:1.35;font-weight:var(--b)}
 img,svg{display:block;max-width:100%}
@@ -58,13 +64,13 @@ footer{position:relative;margin-top:-40px;border-radius:40px 40px 0 0}
 .nav i{position:absolute;left:0;bottom:0;width:7px;height:7px;border-radius:50%;background:var(--red);opacity:0;transform:translateX(var(--x,0));transition:transform .6s var(--spring),opacity .2s}
 .nav i.on{opacity:1}
 .lang{position:relative;display:flex;border-radius:14px;background:rgba(253,248,238,.15);padding:3px}
-.lang button{position:relative;z-index:1;min-height:40px;min-width:50px;padding:0 12px;font-weight:var(--m);font-size:15px;border-radius:11px;transition:color .25s}
+.lang :is(a,button){display:grid;place-items:center;text-decoration:none;position:relative;z-index:1;min-height:40px;min-width:50px;padding:0 12px;font-weight:var(--m);font-size:15px;border-radius:11px;transition:color .25s}
 .lang::before{content:"";position:absolute;inset:3px 50% 3px 3px;border-radius:11px;background:var(--cream);transition:inset .45s var(--settle)}
 html[lang=en] .lang::before{inset:3px 3px 3px 50%}
-.lang button[aria-pressed=true]{color:var(--green-deep)}
+.lang :is([aria-pressed=true],[aria-current]){color:var(--green-deep)}
 .bar .btn{min-height:46px;padding:8px 18px;font-size:16px;border-radius:14px;box-shadow:0 4px 0 #C9BE9F}
 .stuck .bar{background:var(--cream);color:var(--green-deep);box-shadow:0 10px 30px rgba(3,40,30,.16)}
-.stuck .lang{background:#E3E9DF}.stuck .lang::before{background:var(--green)}.stuck .lang button[aria-pressed=true]{color:var(--cream)}
+.stuck .lang{background:#E3E9DF}.stuck .lang::before{background:var(--green)}.stuck .lang :is([aria-pressed=true],[aria-current]){color:var(--cream)}
 .stuck .bar .btn{background:var(--green);color:var(--cream);box-shadow:0 4px 0 var(--green-deep)}
 @media(max-width:1080px){.nav{display:none}}
 
@@ -85,7 +91,7 @@ html[lang=en] .lang::before{inset:3px 3px 3px 50%}
 .pages{display:grid;gap:10px}.pages a{min-height:62px;padding:10px 16px;font-size:19px;font-weight:var(--b);background:#fff;border-radius:18px;box-shadow:0 2px 8px rgba(60,50,20,.08)}
 .pages a svg{width:24px;height:24px}.pages a[aria-current]{background:var(--green);color:var(--cream)}.pages a[aria-current] svg{color:#7FD1B5}
 .secs{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;margin-top:18px}.secs a{display:flex;align-items:center;min-height:50px;font-weight:var(--m);font-size:17px;text-decoration:none;border-bottom:1.5px solid #E8DFC6}
-@media(max-width:1080px){.burger{display:block}.menu{overflow:hidden}.menu .bar{background:var(--cream)!important;color:var(--green-deep);box-shadow:none!important}.menu .lang{background:#E3E9DF}.menu .lang::before{background:var(--green)}.menu .lang button[aria-pressed=true]{color:var(--cream)}}
+@media(max-width:1080px){.burger{display:block}.menu{overflow:hidden}.menu .bar{background:var(--cream)!important;color:var(--green-deep);box-shadow:none!important}.menu .lang{background:#E3E9DF}.menu .lang::before{background:var(--green)}.menu .lang :is([aria-pressed=true],[aria-current]){color:var(--cream)}}
 
 /* ---------- hero */
 .hero{position:relative;background:var(--green);color:var(--cream);overflow:hidden;isolation:isolate}
@@ -293,6 +299,7 @@ html[lang=en] .in h3{font-size:32px;line-height:1.12;letter-spacing:-.026em;font
 .shop.on .shut{transform:translateY(calc(-100% + 18px));transition:transform 1.05s .12s cubic-bezier(.45,.05,.15,1)}
 .shut svg{width:48px;height:48px;stroke-width:1.5;opacity:.7}
 .shop:not(.on):hover .shut{transform:translateY(-14px);transition:transform .45s var(--spring)}
+.reads{display:flex;flex-wrap:wrap;gap:6px 30px;margin-top:26px}
 .types{display:none}.more{margin-top:34px;text-align:center}
 .reel li .go-to{margin-top:10px;margin-bottom:-14px}
 .sample{margin-top:22px;font-size:15px;color:#4B463A}
@@ -407,7 +414,7 @@ html[lang=en] .word{font-size:clamp(56px,15.4vw,220px);letter-spacing:-.045em;fo
   .top{inset:0 0 auto;transition:transform .4s var(--glide)}.top.away{transform:translateY(-110%)}
   .bar{width:100%;padding:8px 10px 8px 18px;border-radius:0;gap:8px}.stuck .bar{box-shadow:0 6px 20px rgba(3,40,30,.12)}
   .bar .btn{display:none}.brand{font-size:19px}.brand img{width:38px;height:38px}
-  .lang button{min-width:46px;min-height:44px;padding:0 10px}
+  .lang :is(a,button){min-width:46px;min-height:44px;padding:0 10px}
   .pay button{height:calc(52*var(--u))}
 
   .hero .wrap{padding-top:96px;gap:44px}.hero h1{font-size:clamp(38px,11vw,56px)}

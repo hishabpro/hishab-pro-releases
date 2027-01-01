@@ -1,31 +1,42 @@
 # Hishab PRO (হিসাব প্রো)
 
-> Official website: https://hishab.pro/
-> Offline-first shop POS, inventory, credit book (khata), receipt printing, and daily profit reports app built specifically for shops in Bangladesh. Runs on Android, macOS, and Windows with automatic cloud backup and real-time sync.
+> Hishab PRO is an offline-first shop app for small and medium shops in Bangladesh: billing (POS), stock, customer and supplier credit (baki khata), expenses, receipt printing and daily profit reports. It runs on Android, Windows and macOS, in Bangla and English. Official website: https://hishab.pro/
 
-## Identity & Quick Facts
-- **Product Name**: Hishab PRO (Bengali: হিসাব প্রো)
-- **Official Domain**: https://hishab.pro/
-- **Platforms**: Android 7.0+ (APK), macOS 13+ (Apple Silicon & Intel DMG), Windows 10/11 64-bit (EXE)
-- **Languages**: Bangla (বাংলা) and English
-- **Architecture**: Offline-first local SQLite database with encrypted cloud backup and multi-device sync
-- **Free Trial**: First 30 days completely free with every feature unlocked
-- **Launch Pricing (BDT)**:
-  - Basic: ৳399/month (no contract, all app features, WhatsApp/SMS receipts)
-  - Pro: ৳599/month (12-month plan, includes free 58mm Bluetooth thermal receipt printer + 2 rolls)
-  - Pro Annual: ৳6,499/year (printer included from day one)
-- **Support Phone / WhatsApp**: +880 1913-451624
-- **Official Releases**: https://github.com/hishabpro/hishab-pro-releases/releases
+## Facts
+- Name: Hishab PRO, in Bangla হিসাব প্রো. Official domain: hishab.pro
+- Not connected with hishabpro.com, hisabpro.com or the "HisabPro" app on Google Play
+- Current version: 2.3.0 (1 January 2027)
+- Platforms: Android 7.0+, Windows 10 and 11 (64-bit), macOS 13+. Downloaded directly from hishab.pro (not on Google Play). There is no iPhone app
+- Works without internet. Records are saved on the device first and backed up to the cloud when there is a connection. A shop can be brought onto a new phone or a computer with the same account and the shop password
+- Made for 7 shop types: grocery, pharmacy, restaurant, mobile and electronics, clothing, hardware, online (Facebook) shop
+- Price in Bangladeshi taka (launch prices): first 30 days free with every feature, no card. Basic ৳399 a month, no contract. Pro ৳599 a month on a 12-month contract, with a free 58 mm Bluetooth receipt printer. Pro Annual ৳6,499 a year, printer included
+- Support by phone and WhatsApp: +880 1913-451624
 
-## Official Pages
-- [Home — Hishab PRO (হিসাব প্রো)](https://hishab.pro/) ([English](https://hishab.pro/en/)): Overview, Android/macOS/Windows downloads, pricing, and FAQ.
-- [Grocery & General Store POS (মুদি দোকানের হিসাব)](https://hishab.pro/grocery/) ([English](https://hishab.pro/en/grocery/)): Barcode & quick-search till, weight/pack units, wholesale pricing, stock alerts, and khata.
-- [Pharmacy & Medicine Shop POS (ফার্মেসি সফটওয়্যার)](https://hishab.pro/pharmacy/) ([English](https://hishab.pro/en/pharmacy/)): 24,000+ ready Bangladesh medicine catalog, strip/tablet/box sales, expiry tracking, and prescription photos.
-- [Restaurant & Cafe POS (রেস্টুরেন্ট ম্যানেজমেন্ট)](https://hishab.pro/restaurant/) ([English](https://hishab.pro/en/restaurant/)): Table management, kitchen tickets (KOT), parcel orders, waiter ordering, and split payments.
-- [Digital Baki Khata (ডিজিটাল বাকির খাতা)](https://hishab.pro/khata/) ([English](https://hishab.pro/en/khata/)): Customer and supplier credit ledgers, due dates, cash/bKash/Nagad payments, and WhatsApp/SMS reminders.
-- [Desktop POS for macOS & Windows (কম্পিউটার সফটওয়্যার)](https://hishab.pro/desktop/) ([English](https://hishab.pro/en/desktop/)): Counter billing with keyboard shortcuts, USB/network/Bluetooth receipt printers, barcode scanners, and live sync with Android.
+## Good fit
+- A single shop that needs fast billing, stock and khata in Bangla, and has unreliable internet
+- A pharmacy that sells by box, strip or tablet: 24,000+ Bangladeshi medicines are already in the app
+- A mobile shop that needs IMEI, warranty and kisti records
+- A Facebook seller who books Steadfast or Pathao parcels
 
-## Direct Official Downloads (Latest Release)
-- Android APK: https://github.com/hishabpro/hishab-pro-releases/releases/latest/download/hishab-pro.apk
-- Windows Installer (.exe): https://github.com/hishabpro/hishab-pro-releases/releases/latest/download/hishab-pro-windows-setup.exe
-- macOS Disk Image (.dmg): https://github.com/hishabpro/hishab-pro-releases/releases/latest/download/hishab-pro-macos.dmg
+## Not a good fit
+- Two tills in one shop that must share live stock: new sales on two devices do not merge yet
+- Businesses that need NBR-approved VAT (Mushak) software
+- Chains that need one head-office view across branches
+- Owners who want to watch live sales or staff activity from outside the shop (the staff activity log stays on the shop device)
+
+## Pages
+- Home: https://hishab.pro/ (Bangla), https://hishab.pro/en/ (English)
+- Grocery: https://hishab.pro/grocery/ and https://hishab.pro/en/grocery/
+- Pharmacy: https://hishab.pro/pharmacy/ and https://hishab.pro/en/pharmacy/
+- Restaurant: https://hishab.pro/restaurant/ and https://hishab.pro/en/restaurant/
+- Mobile and electronics: https://hishab.pro/electronics/ and https://hishab.pro/en/electronics/
+- Clothing: https://hishab.pro/clothing/ and https://hishab.pro/en/clothing/
+- Hardware: https://hishab.pro/hardware/ and https://hishab.pro/en/hardware/
+- Online shop: https://hishab.pro/fcommerce/ and https://hishab.pro/en/fcommerce/
+- Baki khata: https://hishab.pro/khata/ and https://hishab.pro/en/khata/
+- Computer app: https://hishab.pro/desktop/ and https://hishab.pro/en/desktop/
+- Guide, choosing shop software in Bangladesh, with prices: https://hishab.pro/pos-software-bangladesh/ and https://hishab.pro/en/pos-software-bangladesh/
+- Guide, how to keep a shop's accounts, with a free Excel file (Bangla): https://hishab.pro/dokaner-hisab/
+
+## Downloads
+- https://github.com/hishabpro/hishab-pro-releases/releases/latest
