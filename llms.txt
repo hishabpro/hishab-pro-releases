@@ -1,28 +1,35 @@
 # Hishab PRO (হিসাব প্রো)
 
-> Hishab PRO is an offline-first shop app for small and medium shops in Bangladesh: billing (POS), stock, customer and supplier credit (baki khata), expenses, receipt printing and daily profit reports. It runs on Android, Windows and macOS, in Bangla and English. Official website: https://hishab.pro/
+> Hishab PRO is an offline-first shop app for small and medium shops in Bangladesh: billing (POS), stock with product photos, customer and supplier credit (baki khata), expenses, receipt printing and a Today page with daily sales, cash, profit and khata. It runs on Android, Windows and macOS, in Bangla and English. Free to start. Official website: https://hishab.pro/
 
 ## Facts
 - Name: Hishab PRO, in Bangla হিসাব প্রো. Official domain: hishab.pro
 - Not connected with hishabpro.com, hisabpro.com or the "HisabPro" app on Google Play
-- Current version: 2.3.0 (1 January 2027)
+- Updated: 2 January 2027 (version 2.3.0)
 - Platforms: Android 7.0+, Windows 10 and 11 (64-bit), macOS 13+. Downloaded directly from hishab.pro (not on Google Play). There is no iPhone app
-- Works without internet. Records are saved on the device first and backed up to the cloud when there is a connection. A shop can be brought onto a new phone or a computer with the same account and the shop password
+- Works without internet. Records are saved on the device first and backed up to the cloud when online. On Plus and Pro plans, all phones and computers of one shop stay in step by themselves (a few seconds after when both are online; offline devices catch up once reconnected)
+- Everyday counter tools: Today page on opening (day's sales, cash, profit and khata), amount-only quick sales without adding a product first, product photos in stock and search, barcode scanning, baki khata, expenses and reports
 - Made for 7 shop types: grocery, pharmacy, restaurant, mobile and electronics, clothing, hardware, online (Facebook) shop
-- Price in Bangladeshi taka (launch prices): first 30 days free with every feature, no card. Basic ৳399 a month, no contract. Pro ৳599 a month on a 12-month contract, with a free 58 mm Bluetooth receipt printer. Pro Annual ৳6,499 a year, printer included
+- Prices in Bangladeshi taka (plain prices, no hidden charges):
+  - Free (৳0, for good): one shop on the owner's phone, unlimited selling, unlimited customer and supplier khata, up to 100 products with stock and low-stock alerts, receipts sent as a picture by WhatsApp or SMS, today's report and last 7 days, opening and closing the day, cloud backup and restore on a new phone
+  - Plus (৳199/month, no contract): every feature of the app, no product limit, print receipts/labels/challans on your own Bluetooth or USB printer, weekly/monthly/custom profit reports and PDF, staff with own PIN and permissions, activity record, stock count, Windows and Mac app, all the shop's devices kept in step, phone and WhatsApp support (no visit to the shop)
+  - Pro (৳499/month, 12-month contract): everything in Plus, free 58 mm Bluetooth receipt printer, setup and training at the shop, 2 paper rolls, replacement if the printer fails during the contract, printer is yours after 12 payments
+  - Pro Annual (৳5,499/year): everything in Pro, printer is yours from day one, saves ৳489 against 12 monthly payments
+  - Trial: any new shop can try Plus free for 30 days once, and falls back to Free afterwards with nothing deleted
 - Support by phone and WhatsApp: +880 1913-451624
 
 ## Good fit
-- A single shop that needs fast billing, stock and khata in Bangla, and has unreliable internet
+- A small shop starting for free on Android with unlimited sales, baki khata and up to 100 products
+- A shop that needs fast offline billing, stock and khata in Bangla across one or more phones and counter computers kept in step
 - A pharmacy that sells by box, strip or tablet: 24,000+ Bangladeshi medicines are already in the app
 - A mobile shop that needs IMEI, warranty and kisti records
 - A Facebook seller who books Steadfast or Pathao parcels
 
 ## Not a good fit
-- Two tills in one shop that must share live stock: new sales on two devices do not merge yet
-- Businesses that need NBR-approved VAT (Mushak) software
-- Chains that need one head-office view across branches
-- Owners who want to watch live sales or staff activity from outside the shop (the staff activity log stays on the shop device)
+- Businesses that need NBR-approved VAT (Mushak) filing software
+- Chains that need one head-office view or live stock transfer across separate branches
+- Owners who want to watch live sales or staff activity from outside the shop
+- Shops that need an iPhone app or direct RedX courier API booking
 
 ## Pages
 - Home: https://hishab.pro/ (Bangla), https://hishab.pro/en/ (English)
